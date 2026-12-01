@@ -4,20 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feras Abu Fares — Senior React Native Developer</title>
-<meta name="description" content="Feras Abu Fares — Senior React Native Developer & Mobile Team Lead based in Amman, Jordan. Building iOS and Android apps for nearly 8 years.">
+<meta name="description" content="Feras Abu Fares — Senior React Native Developer & Mobile Team Lead based in Amman, Jordan. Building iOS and Android apps for 8 years.">
 <meta name="theme-color" content="#0F1216">
 <meta property="og:title" content="Feras Abu Fares — Senior React Native Developer">
 <meta property="og:description" content="Mobile Team Lead building iOS & Android apps with React Native. Available for full-time roles and full app projects.">
-<meta property="og:url" content="https://ferasabufares.com">
+<meta property="og:url" content="https://www.ferasabufares.com/">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://ferasabufares.com">
+<meta property="og:image" content="https://www.ferasabufares.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="769">
+<meta property="og:image:alt" content="Feras Abu Fares — React Native expert building iOS &amp; Android apps">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.ferasabufares.com/assets/og-image.jpg">
+<link rel="canonical" href="https://www.ferasabufares.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Feras Abu Fares","jobTitle":"Senior React Native Developer","url":"https://ferasabufares.com","address":{"@type":"PostalAddress","addressLocality":"Amman","addressCountry":"JO"},"knowsAbout":["React Native","TypeScript","iOS","Android","Mobile development"]}
+{"@context":"https://schema.org","@type":"Person","name":"Feras Abu Fares","jobTitle":"Senior React Native Developer","url":"https://www.ferasabufares.com/","image":"https://www.ferasabufares.com/assets/feras.jpg","address":{"@type":"PostalAddress","addressLocality":"Amman","addressCountry":"JO"},"sameAs":["https://www.linkedin.com/in/feras-abu-fares-522236140/"],"knowsAbout":["React Native","TypeScript","iOS","Android","Mobile development"]}
 </script>
 <style>
   :root{
@@ -59,15 +65,9 @@
   .stat b{display:block;font-size:30px;font-family:"Space Grotesk";letter-spacing:-.02em}
   .stat span{font-size:14px;color:var(--muted)}
 
-  .phone{justify-self:center;width:250px;height:500px;border-radius:42px;background:#0A0C0F;border:1px solid #2C343E;padding:12px;box-shadow:0 40px 80px -30px rgba(198,242,78,.25),0 0 0 8px #13171C;position:relative;transform:rotate(-4deg)}
-  html[dir="rtl"] .phone{transform:rotate(4deg)}
-  .screen{height:100%;border-radius:32px;background:linear-gradient(160deg,#1B222B,#11151A);overflow:hidden;padding:44px 16px 16px;position:relative}
-  .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:14px;background:#0A0C0F}
-  .app-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .app{aspect-ratio:1;border-radius:16px;display:grid;place-items:center;font-size:24px}
-  .a1{background:#C6F24E}.a2{background:#FFB86B}.a3{background:#7AA2FF}.a4{background:#FF7A9A}.a5{background:#59E0C5}.a6{background:#2A323C}
-  .code-card{margin-top:22px;background:rgba(0,0,0,.35);border:1px solid #28303A;border-radius:14px;padding:12px;font:11px/1.7 var(--mono);color:#B8C2CC;direction:ltr;text-align:left;white-space:nowrap}
-  .k{color:#FF7A9A}.s{color:var(--accent)}.f{color:#7AA2FF}
+  .portrait{justify-self:center;position:relative;width:min(320px,100%)}
+  .portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--accent);box-shadow:0 30px 70px -25px rgba(198,242,78,.35)}
+  .portrait .exp{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--text);color:var(--bg);font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 
   section{padding:80px 0;border-top:1px solid var(--line)}
   .eyebrow{font:500 13px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.12em}
@@ -122,7 +122,8 @@
 
   @media (max-width:900px){
     .hero{grid-template-columns:1fr;padding-top:56px}
-    .phone{display:none}
+    .portrait{width:200px;order:-1;justify-self:start}
+    .portrait .exp{font-size:12px;padding:6px 14px}
     .grid{grid-template-columns:1fr}
     .skills{grid-template-columns:repeat(2,1fr)}
     .nav-links{display:none}
@@ -140,7 +141,6 @@
     </a>
     <div class="nav-links">
       <a href="#work"><span data-lang="en">Work</span><span data-lang="ar">أعمالي</span></a>
-      <a href="#apps"><span data-lang="en">My Apps</span><span data-lang="ar">تطبيقاتي</span></a>
       <a href="#skills"><span data-lang="en">Skills</span><span data-lang="ar">المهارات</span></a>
       <a href="#experience"><span data-lang="en">Experience</span><span data-lang="ar">الخبرة</span></a>
       <a href="#contact"><span data-lang="en">Contact</span><span data-lang="ar">تواصل</span></a>
@@ -159,33 +159,22 @@
       </span>
       <h1 data-lang="en">I build mobile apps people <span class="hl">actually use.</span></h1>
       <h1 data-lang="ar">أبني تطبيقات موبايل <span class="hl">يستخدمها الناس فعلاً.</span></h1>
-      <p class="lead" data-lang="en">Senior React Native Developer &amp; Mobile Team Lead based in Amman, Jordan. Nearly 8 years shipping iOS and Android apps — from fintech platforms with 50K+ downloads to consumer apps and games.</p>
-      <p class="lead" data-lang="ar">مطوّر React Native أول وقائد فريق موبايل من عمّان، الأردن. قرابة 8 سنوات في بناء ونشر تطبيقات iOS وAndroid — من منصات مالية تجاوزت 50 ألف تحميل إلى تطبيقات استهلاكية وألعاب.</p>
+      <p class="lead" data-lang="en">Senior React Native Developer &amp; Mobile Team Lead based in Amman, Jordan. 8 years shipping iOS and Android apps — from fintech platforms with 50K+ downloads to consumer apps and games.</p>
+      <p class="lead" data-lang="ar">مطوّر React Native أول وقائد فريق موبايل من عمّان، الأردن. 8 سنوات في بناء ونشر تطبيقات iOS وAndroid — من منصات مالية تجاوزت 50 ألف تحميل إلى تطبيقات استهلاكية وألعاب.</p>
       <div class="cta">
         <a class="btn btn-p" href="#contact"><span data-lang="en">Let's work together</span><span data-lang="ar">لنعمل معاً</span></a>
         <a class="btn btn-g" href="#work"><span data-lang="en">See my work</span><span data-lang="ar">شاهد أعمالي</span></a>
+        <a class="btn btn-g" href="/assets/Feras_Abu_Fares_CV.pdf" download><span data-lang="en">Download CV ↓</span><span data-lang="ar">تحميل السيرة الذاتية ↓</span></a>
       </div>
       <div class="stats">
-        <div class="stat"><b>~8</b><span data-lang="en">Years in mobile</span><span data-lang="ar">سنوات في الموبايل</span></div>
-        <div class="stat"><b>50K+</b><span data-lang="en">Downloads on Tameed</span><span data-lang="ar">تحميل لتطبيق تعميد</span></div>
+        <div class="stat"><b>8</b><span data-lang="en">Years in mobile</span><span data-lang="ar">سنوات في الموبايل</span></div>
+        <div class="stat"><b>50K+</b><span data-lang="en">Downloads on apps I built</span><span data-lang="ar">تحميل لتطبيقات بنيتها</span></div>
         <div class="stat"><b>iOS + Android</b><span data-lang="en">One codebase</span><span data-lang="ar">بكود واحد</span></div>
       </div>
     </div>
-    <div class="phone" aria-hidden="true">
-      <div class="screen">
-        <div class="notch"></div>
-        <div class="app-row">
-          <div class="app a1">📱</div><div class="app a2">🍔</div><div class="app a3">💼</div>
-          <div class="app a4">🐝</div><div class="app a5">🌙</div><div class="app a6">⚛️</div>
-        </div>
-        <div class="code-card">
-<span class="k">const</span> <span class="f">Feras</span> = {<br>
-&nbsp;&nbsp;stack: <span class="s">'React Native'</span>,<br>
-&nbsp;&nbsp;ships: [<span class="s">'iOS'</span>, <span class="s">'Android'</span>],<br>
-&nbsp;&nbsp;leads: <span class="s">'Mobile Team'</span>,<br>
-};
-        </div>
-      </div>
+    <div class="portrait">
+      <img src="/assets/feras.jpg" width="400" height="400" alt="Feras Abu Fares" fetchpriority="high">
+      <span class="exp" data-lang="en">8 years experience</span><span class="exp" data-lang="ar">8 سنوات خبرة</span>
     </div>
   </header>
 </div>
@@ -202,38 +191,15 @@
     <div class="grid">
       <article class="card">
         <div class="card-top">
-          <div class="icon" style="background:#1F2A14">💳</div>
-          <div><h3 data-lang="en">Tameed</h3><h3 data-lang="ar">تعميد</h3>
-            <div class="meta" data-lang="en">Fintech · Saudi Arabia</div><div class="meta" data-lang="ar">تقنية مالية · السعودية</div></div>
-          <span class="badge live">50K+</span>
-        </div>
-        <p data-lang="en">A Saudi lending platform that finances government purchase orders. I was the sole mobile developer, working with 3 backend/web engineers and 3 QA to take the app from build to 50K+ downloads.</p>
-        <p data-lang="ar">منصة تمويل سعودية لتمويل أوامر الشراء الحكومية. كنت مطوّر الموبايل الوحيد، بالتعاون مع 3 مهندسي باك إند وويب و3 مختبري جودة، حتى وصل التطبيق لأكثر من 50 ألف تحميل.</p>
-        <div class="chips"><span class="chip">React Native</span><span class="chip">iOS</span><span class="chip">Android</span><span class="chip">Fintech</span></div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <div class="icon" style="background:#152034">💼</div>
-          <div><h3>Inviews</h3>
-            <div class="meta" data-lang="en">Recruitment · Jobs</div><div class="meta" data-lang="ar">توظيف · وظائف</div></div>
-          <span class="badge live" data-lang="en">Live</span><span class="badge live" data-lang="ar">منشور</span>
-        </div>
-        <p data-lang="en">A hiring and video-interview app available on both Google Play and the App Store.</p>
-        <p data-lang="ar">تطبيق للتوظيف والمقابلات المصوّرة، متوفر على Google Play وApp Store.</p>
-        <div class="chips"><span class="chip">React Native</span><span class="chip">iOS</span><span class="chip">Android</span></div>
-        <div class="links"><a href="https://play.google.com/store/apps/details?id=com.jobbit.app" target="_blank" rel="noopener">Google Play ↗</a></div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
           <div class="icon" style="background:#33220F">🍔</div>
           <div><h3>biteME</h3>
             <div class="meta" data-lang="en">Food · Amman</div><div class="meta" data-lang="ar">طعام · عمّان</div></div>
+          <span class="badge live" data-lang="en">Live</span><span class="badge live" data-lang="ar">منشور</span>
         </div>
         <p data-lang="en">A swipe-based food discovery and ordering app — swipe through dishes from restaurants and local brands in Amman and order what you like.</p>
         <p data-lang="ar">تطبيق لاكتشاف وطلب الطعام بأسلوب السحب (Swipe) — تصفّح أطباق مطاعم عمّان والعلامات المحلية واطلب ما يعجبك.</p>
         <div class="chips"><span class="chip">React Native</span><span class="chip">Gestures &amp; Animation</span><span class="chip">Ordering</span></div>
+        <div class="links"><a href="https://play.google.com/store/apps/details?id=com.bitesnbags.biteme" target="_blank" rel="noopener">Google Play ↗</a><a href="https://apps.apple.com/jo/app/id6446312216" target="_blank" rel="noopener">App Store ↗</a></div>
       </article>
 
       <article class="card">
@@ -247,43 +213,6 @@
         <p data-lang="ar">منصة يضيف فيها المشتري طلبه وتصله عروض أسعار من التجار، مع محادثة خاصة. طُوّر في ميرواس للتكنولوجيا ومنشور على Google Play.</p>
         <div class="chips"><span class="chip">React Native</span><span class="chip">Android</span><span class="chip">Chat</span></div>
         <div class="links"><a href="https://play.google.com/store/apps/details?id=com.merwas.tojar" target="_blank" rel="noopener">Google Play ↗</a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- MY APPS -->
-<section id="apps">
-  <div class="wrap">
-    <span class="eyebrow" data-lang="en">My own apps</span><span class="eyebrow" data-lang="ar">تطبيقاتي الخاصة</span>
-    <h2 data-lang="en">Things I'm building</h2>
-    <h2 data-lang="ar">مشاريع أعمل عليها</h2>
-    <p class="sub" data-lang="en">Independent apps and games published under ferasabufares.com.</p>
-    <p class="sub" data-lang="ar">تطبيقات وألعاب مستقلة تُنشر تحت ferasabufares.com.</p>
-
-    <div class="grid">
-      <article class="card">
-        <div class="card-top">
-          <div class="icon" style="background:#1A1E3A">🌙</div>
-          <div><h3>حكايات النوم</h3>
-            <div class="meta" data-lang="en">Kids · Ages 3–8</div><div class="meta" data-lang="ar">أطفال · من 3 إلى 8 سنوات</div></div>
-          <span class="badge" data-lang="en">In development</span><span class="badge" data-lang="ar">قيد التطوير</span>
-        </div>
-        <p data-lang="en">An Arabic audio bedtime-routine app for children — calm stories that help kids wind down and sleep.</p>
-        <p data-lang="ar">تطبيق صوتي عربي لروتين النوم عند الأطفال — حكايات هادئة تساعدهم على الاسترخاء والنوم.</p>
-        <div class="chips"><span class="chip">React Native</span><span class="chip">Audio</span><span class="chip">AR / EN</span></div>
-      </article>
-
-      <article class="card">
-        <div class="card-top">
-          <div class="icon" style="background:#2E2A0E">🐝</div>
-          <div><h3>Busy Bee</h3>
-            <div class="meta" data-lang="en">Casual game</div><div class="meta" data-lang="ar">لعبة كاجوال</div></div>
-          <span class="badge" data-lang="en">In development</span><span class="badge" data-lang="ar">قيد التطوير</span>
-        </div>
-        <p data-lang="en">A one-tap arcade game — guide a busy bee between flower stalks. Coming to Android and iPhone.</p>
-        <p data-lang="ar">لعبة أركيد بلمسة واحدة — وجّه النحلة بين سيقان الأزهار. قريباً على Android وiPhone.</p>
-        <div class="chips"><span class="chip">React Native</span><span class="chip">Game</span><span class="chip">AdMob</span></div>
       </article>
     </div>
   </div>
@@ -366,6 +295,7 @@
       <p class="sub" data-lang="ar">متاح لوظائف الموبايل في الأردن والخليج، ولمشاريع تطبيقات كاملة للعملاء من أي مكان.</p>
       <div class="cta" id="contactLinks">
         <a class="btn btn-p" href="mailto:feras.mabufares@gmail.com">✉️ feras.mabufares@gmail.com</a>
+        <a class="btn btn-g" href="/assets/Feras_Abu_Fares_CV.pdf" download><span data-lang="en">Download CV ↓</span><span data-lang="ar">تحميل السيرة الذاتية ↓</span></a>
       </div>
     </div>
   </div>
@@ -383,12 +313,13 @@
 <script>
   /* ===== EDIT HERE: add your profile links (leave "" to hide) ===== */
   const LINKS = {
-    linkedin: "",   // e.g. "https://www.linkedin.com/in/your-name"
+    linkedin: "https://www.linkedin.com/in/feras-abu-fares-522236140/",
+    whatsapp: "https://wa.me/962789768741",
     github:   "",   // e.g. "https://github.com/your-name"
     upwork:   "",   // e.g. "https://www.upwork.com/freelancers/~..."
     mostaql:  ""    // e.g. "https://mostaql.com/u/..."
   };
-  const LABELS = { linkedin:"LinkedIn", github:"GitHub", upwork:"Upwork", mostaql:"مستقل · Mostaql" };
+  const LABELS = { linkedin:"LinkedIn", whatsapp:"WhatsApp", github:"GitHub", upwork:"Upwork", mostaql:"مستقل · Mostaql" };
   const box = document.getElementById("contactLinks");
   Object.keys(LINKS).forEach(k => {
     if (!LINKS[k]) return;
